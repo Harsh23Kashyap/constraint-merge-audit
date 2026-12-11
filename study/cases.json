@@ -1,0 +1,362 @@
+[
+  {
+    "id": "simple-01",
+    "family": "simple",
+    "keywords": [
+      "cloud",
+      "bicycle",
+      "sailor",
+      "window",
+      "harbor",
+      "village",
+      "museum",
+      "bridge"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-02",
+    "family": "simple",
+    "keywords": [
+      "garden",
+      "train",
+      "station",
+      "meadow",
+      "lantern",
+      "village",
+      "island",
+      "bicycle"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-03",
+    "family": "simple",
+    "keywords": [
+      "library",
+      "window",
+      "camera",
+      "valley",
+      "museum",
+      "village",
+      "sunrise",
+      "cloud"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-04",
+    "family": "simple",
+    "keywords": [
+      "market",
+      "bicycle",
+      "library",
+      "window",
+      "garden",
+      "museum",
+      "harbor",
+      "mountain"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-05",
+    "family": "simple",
+    "keywords": [
+      "market",
+      "island",
+      "sunrise",
+      "train",
+      "artist",
+      "library",
+      "lantern",
+      "bridge"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-06",
+    "family": "simple",
+    "keywords": [
+      "window",
+      "bridge",
+      "teacher",
+      "cloud",
+      "artist",
+      "harbor",
+      "valley",
+      "museum"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-07",
+    "family": "simple",
+    "keywords": [
+      "mountain",
+      "cloud",
+      "camera",
+      "artist",
+      "museum",
+      "river",
+      "station",
+      "train"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-08",
+    "family": "simple",
+    "keywords": [
+      "station",
+      "lantern",
+      "cloud",
+      "valley",
+      "island",
+      "meadow",
+      "forest",
+      "museum"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-09",
+    "family": "simple",
+    "keywords": [
+      "station",
+      "garden",
+      "sailor",
+      "teacher",
+      "cloud",
+      "mountain",
+      "library",
+      "village"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-10",
+    "family": "simple",
+    "keywords": [
+      "cloud",
+      "meadow",
+      "station",
+      "lantern",
+      "sailor",
+      "harbor",
+      "train",
+      "market"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-11",
+    "family": "simple",
+    "keywords": [
+      "garden",
+      "camera",
+      "sailor",
+      "artist",
+      "market",
+      "forest",
+      "mountain",
+      "village"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "simple-12",
+    "family": "simple",
+    "keywords": [
+      "artist",
+      "market",
+      "island",
+      "teacher",
+      "lantern",
+      "river",
+      "camera",
+      "bicycle"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-01",
+    "family": "compound",
+    "keywords": [
+      "waterfall",
+      "seashell",
+      "notebook",
+      "lighthouse",
+      "windmill",
+      "moonlight",
+      "snowflake",
+      "doorbell"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-02",
+    "family": "compound",
+    "keywords": [
+      "snowflake",
+      "bookstore",
+      "keyboard",
+      "jellyfish",
+      "pineapple",
+      "greenhouse",
+      "blueberry",
+      "lighthouse"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-03",
+    "family": "compound",
+    "keywords": [
+      "seashell",
+      "blueberry",
+      "suitcase",
+      "moonlight",
+      "snowflake",
+      "jellyfish",
+      "bookstore",
+      "lighthouse"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-04",
+    "family": "compound",
+    "keywords": [
+      "backpack",
+      "lighthouse",
+      "doorbell",
+      "courthouse",
+      "footprint",
+      "pineapple",
+      "fireplace",
+      "jellyfish"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-05",
+    "family": "compound",
+    "keywords": [
+      "doorbell",
+      "blueberry",
+      "bookstore",
+      "rainbow",
+      "suitcase",
+      "waterfall",
+      "keyboard",
+      "lighthouse"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-06",
+    "family": "compound",
+    "keywords": [
+      "greenhouse",
+      "raincoat",
+      "suitcase",
+      "snowflake",
+      "doorbell",
+      "toothbrush",
+      "blueberry",
+      "fireplace"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-07",
+    "family": "compound",
+    "keywords": [
+      "waterfall",
+      "keyboard",
+      "snowflake",
+      "footprint",
+      "suitcase",
+      "bookstore",
+      "windmill",
+      "moonlight"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-08",
+    "family": "compound",
+    "keywords": [
+      "toothbrush",
+      "rainbow",
+      "waterfall",
+      "playground",
+      "bookstore",
+      "moonlight",
+      "keyboard",
+      "backpack"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-09",
+    "family": "compound",
+    "keywords": [
+      "rainbow",
+      "toothbrush",
+      "courthouse",
+      "greenhouse",
+      "playground",
+      "notebook",
+      "fireplace",
+      "lighthouse"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-10",
+    "family": "compound",
+    "keywords": [
+      "toothbrush",
+      "doorbell",
+      "seashell",
+      "lighthouse",
+      "sunflower",
+      "raincoat",
+      "greenhouse",
+      "keyboard"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-11",
+    "family": "compound",
+    "keywords": [
+      "sunflower",
+      "keyboard",
+      "blueberry",
+      "playground",
+      "fireplace",
+      "courthouse",
+      "suitcase",
+      "moonlight"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  },
+  {
+    "id": "compound-12",
+    "family": "compound",
+    "keywords": [
+      "windmill",
+      "raincoat",
+      "sunflower",
+      "playground",
+      "rainbow",
+      "bookstore",
+      "blueberry",
+      "courthouse"
+    ],
+    "task": "Write a coherent short paragraph that contains every required word exactly as written. Do not add a keyword checklist."
+  }
+]
