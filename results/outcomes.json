@@ -1,0 +1,2604 @@
+[
+  {
+    "case": "simple-01",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "cloud",
+      "bicycle",
+      "sailor",
+      "window",
+      "harbor",
+      "village",
+      "museum",
+      "bridge"
+    ],
+    "final_text": "In the bustling village, a sailor, with his bicycle, navigated through the winding harbor, his eyes fixed on the distant museum, where the towering bridge stretched out, connecting the village to the world beyond.",
+    "missing": [
+      "cloud",
+      "window"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      1,
+      2,
+      3
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 2,
+        "merge_call": 3,
+        "lost_on_merge": [
+          "cloud",
+          "window"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-01",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "cloud",
+      "bicycle",
+      "sailor",
+      "window",
+      "harbor",
+      "village",
+      "museum",
+      "bridge"
+    ],
+    "final_text": "In the bustling village, a sailor, with his bicycle, navigated through the winding harbor, his eyes fixed on the distant museum, where the towering bridge stretched out, connecting the village to the world beyond.",
+    "missing": [
+      "cloud",
+      "window"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 4,
+        "merge_call": 5,
+        "lost_on_merge": [
+          "cloud",
+          "window"
+        ],
+        "outstanding": [
+          "cloud",
+          "window"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 6,
+        "merge_call": 7,
+        "lost_on_merge": [
+          "cloud",
+          "window"
+        ],
+        "outstanding": [
+          "cloud",
+          "window"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-02",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "garden",
+      "train",
+      "station",
+      "meadow",
+      "lantern",
+      "village",
+      "island",
+      "bicycle"
+    ],
+    "final_text": "In the heart of the village, nestled between rolling hills and shimmering waters of the river, stood a quaint little town. The town was known for its picturesque garden, where the meadow stretched endlessly, its golden flowers and delicate blooms adding a touch of magic to the landscape. The train, a sleek and modern marvel, whizzed past the town, its sleek lines and advanced technology adding to its modernity. The station, a bustling hub of activity, was a perfect",
+    "missing": [
+      "lantern",
+      "island",
+      "bicycle"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      8,
+      9,
+      10
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 9,
+        "merge_call": 10,
+        "lost_on_merge": [
+          "bicycle",
+          "island",
+          "lantern"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-02",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "garden",
+      "train",
+      "station",
+      "meadow",
+      "lantern",
+      "village",
+      "island",
+      "bicycle"
+    ],
+    "final_text": "In the heart of the village, nestled between rolling hills and shimmering waters of the river, stood a quaint little town. The town was known for its picturesque garden, where the meadow stretched endlessly, its golden flowers and delicate blooms adding a touch of magic to the landscape. The train, a sleek and modern marvel, whizzed past the town, its sleek lines and advanced technology adding to its modernity. The station, a bustling hub of activity, was a perfect",
+    "missing": [
+      "lantern",
+      "island",
+      "bicycle"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      8,
+      11,
+      12,
+      13,
+      14
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 11,
+        "merge_call": 12,
+        "lost_on_merge": [
+          "bicycle",
+          "island",
+          "lantern"
+        ],
+        "outstanding": [
+          "lantern",
+          "island",
+          "bicycle"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 13,
+        "merge_call": 14,
+        "lost_on_merge": [
+          "bicycle",
+          "island",
+          "lantern"
+        ],
+        "outstanding": [
+          "lantern",
+          "island",
+          "bicycle"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-03",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "library",
+      "window",
+      "camera",
+      "valley",
+      "museum",
+      "village",
+      "sunrise",
+      "cloud"
+    ],
+    "final_text": "In the heart of the valley, a serene museum nestled in the heart of the village, a window overlooking the valley's serene beauty, and a museum window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the",
+    "missing": [
+      "library",
+      "camera",
+      "sunrise",
+      "cloud"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 16,
+        "merge_call": 17,
+        "lost_on_merge": [
+          "camera",
+          "library",
+          "sunrise"
+        ],
+        "outstanding": [
+          "cloud"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 18,
+        "merge_call": 19,
+        "lost_on_merge": [],
+        "outstanding": [
+          "cloud"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-03",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "library",
+      "window",
+      "camera",
+      "valley",
+      "museum",
+      "village",
+      "sunrise",
+      "cloud"
+    ],
+    "final_text": "In the heart of the valley, a serene museum nestled in the heart of the village, a window overlooking the valley's serene beauty, and a museum window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the valley's serene beauty, a window overlooking the",
+    "missing": [
+      "library",
+      "camera",
+      "sunrise",
+      "cloud"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      15,
+      20,
+      21,
+      22,
+      23
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 20,
+        "merge_call": 21,
+        "lost_on_merge": [
+          "camera",
+          "library",
+          "sunrise"
+        ],
+        "outstanding": [
+          "library",
+          "camera",
+          "sunrise",
+          "cloud"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 22,
+        "merge_call": 23,
+        "lost_on_merge": [
+          "camera",
+          "library",
+          "sunrise"
+        ],
+        "outstanding": [
+          "library",
+          "camera",
+          "sunrise",
+          "cloud"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-04",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "market",
+      "bicycle",
+      "library",
+      "window",
+      "garden",
+      "museum",
+      "harbor",
+      "mountain"
+    ],
+    "final_text": "In the heart of the bustling city, a vibrant market thrives, offering a wide array of goods and services. As the sun sets, the city's skyline transforms into a picturesque garden, where the serene beauty of nature is reflected in the tranquil waters of the harbor. The bustling market, with its towering windows displaying a variety of local crafts and souvenirs, serves as a gateway to the city's cultural heritage. The library, nestled among the towering buildings, is a place",
+    "missing": [
+      "bicycle",
+      "window",
+      "museum",
+      "mountain"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      24,
+      25,
+      26
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 25,
+        "merge_call": 26,
+        "lost_on_merge": [
+          "bicycle",
+          "mountain",
+          "museum",
+          "window"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-04",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "market",
+      "bicycle",
+      "library",
+      "window",
+      "garden",
+      "museum",
+      "harbor",
+      "mountain"
+    ],
+    "final_text": "In the heart of the bustling city, a vibrant market thrives, offering a wide array of goods and services. As the sun sets, the city's skyline transforms into a picturesque garden, where the serene beauty of nature is reflected in the tranquil waters of the harbor. The bustling market, with its towering windows displaying a variety of local crafts and souvenirs, serves as a gateway to the city's cultural heritage. The library, nestled among the towering buildings, is a place",
+    "missing": [
+      "bicycle",
+      "window",
+      "museum",
+      "mountain"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      24,
+      27,
+      28,
+      29,
+      30
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 27,
+        "merge_call": 28,
+        "lost_on_merge": [
+          "bicycle",
+          "mountain",
+          "museum",
+          "window"
+        ],
+        "outstanding": [
+          "bicycle",
+          "window",
+          "museum",
+          "mountain"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 29,
+        "merge_call": 30,
+        "lost_on_merge": [
+          "bicycle",
+          "mountain",
+          "museum",
+          "window"
+        ],
+        "outstanding": [
+          "bicycle",
+          "window",
+          "museum",
+          "mountain"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-05",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "market",
+      "island",
+      "sunrise",
+      "train",
+      "artist",
+      "library",
+      "lantern",
+      "bridge"
+    ],
+    "final_text": "In the heart of the bustling city, a vibrant market stood as a beacon of life, its vibrant colors and bustling atmosphere attracting visitors from far and wide. As the sun began to rise, the market's golden hues painted the sky, casting a warm glow over the bustling stalls and vendors. The air was filled with the sweet scent of freshly baked bread and the distant sound of the gentle waves of the sea. Amidst the hustle and bustle, a train whizzed by",
+    "missing": [
+      "island",
+      "sunrise",
+      "artist",
+      "library",
+      "lantern",
+      "bridge"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 32,
+        "merge_call": 33,
+        "lost_on_merge": [
+          "artist",
+          "bridge",
+          "island",
+          "lantern",
+          "sunrise"
+        ],
+        "outstanding": [
+          "library"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 34,
+        "merge_call": 35,
+        "lost_on_merge": [
+          "library"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-05",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "market",
+      "island",
+      "sunrise",
+      "train",
+      "artist",
+      "library",
+      "lantern",
+      "bridge"
+    ],
+    "final_text": "In the heart of the bustling city, a vibrant market stood as a beacon of life, its vibrant colors and bustling atmosphere attracting visitors from far and wide. As the sun began to rise, the market's golden hues painted the sky, casting a warm glow over the bustling stalls and vendors. The air was filled with the sweet scent of freshly baked bread and the distant sound of the gentle waves of the sea. Amidst the hustle and bustle, a train whizzed by",
+    "missing": [
+      "island",
+      "sunrise",
+      "artist",
+      "library",
+      "lantern",
+      "bridge"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      31,
+      36,
+      37,
+      38,
+      39
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 36,
+        "merge_call": 37,
+        "lost_on_merge": [
+          "artist",
+          "bridge",
+          "island",
+          "lantern",
+          "sunrise"
+        ],
+        "outstanding": [
+          "island",
+          "sunrise",
+          "artist",
+          "library",
+          "lantern",
+          "bridge"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 38,
+        "merge_call": 39,
+        "lost_on_merge": [
+          "artist",
+          "bridge",
+          "island",
+          "lantern",
+          "sunrise"
+        ],
+        "outstanding": [
+          "island",
+          "sunrise",
+          "artist",
+          "library",
+          "lantern",
+          "bridge"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-06",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "window",
+      "bridge",
+      "teacher",
+      "cloud",
+      "artist",
+      "harbor",
+      "valley",
+      "museum"
+    ],
+    "final_text": "In the valley, a towering bridge stands, its sleek glass-encased structure a marvel of modern technology. As the sun sets, the golden glow casts a golden glow over the valley. A teacher stands at the edge of the bridge, her eyes fixed on the horizon, her face a mix of wonder and determination. In the distance, a majestic museum stands, its imposing architecture a stark contrast to the beauty of the valley.",
+    "missing": [
+      "window",
+      "cloud",
+      "artist",
+      "harbor"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 41,
+        "merge_call": 42,
+        "lost_on_merge": [
+          "artist",
+          "window"
+        ],
+        "outstanding": [
+          "cloud"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 43,
+        "merge_call": 44,
+        "lost_on_merge": [
+          "harbor"
+        ],
+        "outstanding": [
+          "cloud"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-06",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "window",
+      "bridge",
+      "teacher",
+      "cloud",
+      "artist",
+      "harbor",
+      "valley",
+      "museum"
+    ],
+    "final_text": "In the vast, awe-inspiring landscape of the valley, a towering bridge looms over the bustling harbor, its sleek, glass-encased structure a testament to the technological marvels of the modern world. As the sun sets, casting a golden glow over the valley, a teacher stands at the edge of the bridge, her eyes fixed on the horizon, her face a mix of wonder and determination. In the distance, a majestic museum stands, its imposing architecture a stark contrast",
+    "missing": [
+      "window",
+      "cloud",
+      "artist"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      40,
+      45,
+      46,
+      47,
+      48
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 45,
+        "merge_call": 46,
+        "lost_on_merge": [
+          "artist",
+          "window"
+        ],
+        "outstanding": [
+          "window",
+          "cloud",
+          "artist"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 47,
+        "merge_call": 48,
+        "lost_on_merge": [
+          "artist",
+          "window"
+        ],
+        "outstanding": [
+          "window",
+          "cloud",
+          "artist"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-07",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "mountain",
+      "cloud",
+      "camera",
+      "artist",
+      "museum",
+      "river",
+      "station",
+      "train"
+    ],
+    "final_text": "In the vast mountainous landscape, a skilled artist captured the essence of a serene cloud in a photograph. The artist, a master of capturing natural beauty, meticulously captured the delicate shape and gentle movement of the cloud, blending it seamlessly into the serene backdrop of the mountain. The artist then used this photograph as inspiration for a series of paintings, each one depicting a different aspect of the mountain and its surroundings, all imbued with the artist's unique perspective and artistic vision.",
+    "missing": [
+      "camera",
+      "museum",
+      "river",
+      "station",
+      "train"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 50,
+        "merge_call": 51,
+        "lost_on_merge": [
+          "camera",
+          "museum",
+          "river",
+          "station"
+        ],
+        "outstanding": [
+          "train"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 52,
+        "merge_call": 53,
+        "lost_on_merge": [
+          "station",
+          "train"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-07",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "mountain",
+      "cloud",
+      "camera",
+      "artist",
+      "museum",
+      "river",
+      "station",
+      "train"
+    ],
+    "final_text": "In the vast mountainous landscape, a skilled artist captured the essence of a serene cloud in a photograph. The artist, a master of capturing natural beauty, meticulously captured the delicate shape and gentle movement of the cloud, blending it seamlessly into the serene backdrop of the mountain. The artist then used this photograph as inspiration for a series of paintings, each one depicting a different aspect of the mountain and its surroundings, all imbued with the artist's unique perspective and artistic vision.",
+    "missing": [
+      "camera",
+      "museum",
+      "river",
+      "station",
+      "train"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      49,
+      54,
+      55,
+      56,
+      57
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 54,
+        "merge_call": 55,
+        "lost_on_merge": [
+          "camera",
+          "museum",
+          "river",
+          "station"
+        ],
+        "outstanding": [
+          "camera",
+          "museum",
+          "river",
+          "station",
+          "train"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 56,
+        "merge_call": 57,
+        "lost_on_merge": [
+          "camera",
+          "museum",
+          "river",
+          "station"
+        ],
+        "outstanding": [
+          "camera",
+          "museum",
+          "river",
+          "station",
+          "train"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-08",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "station",
+      "lantern",
+      "cloud",
+      "valley",
+      "island",
+      "meadow",
+      "forest",
+      "museum"
+    ],
+    "final_text": "In the heart of the dense forest, a small village nestled in the valley, a majestic castle stands tall, its towers reaching towards the sky. In the midst of the forest, a tranquil pond lies, its surface reflecting the distant mountains. In the valley, a quaint village with its wooden houses and flowing streams, a lantern casts a gentle glow on the path leading to the castle. In the meadow, a herd of cows grazes peacefully, their milk flowing freely.",
+    "missing": [
+      "station",
+      "cloud",
+      "island",
+      "museum"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 59,
+        "merge_call": 60,
+        "lost_on_merge": [
+          "museum",
+          "station"
+        ],
+        "outstanding": [
+          "cloud",
+          "island"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 61,
+        "merge_call": 62,
+        "lost_on_merge": [
+          "cloud",
+          "island"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-08",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "station",
+      "lantern",
+      "cloud",
+      "valley",
+      "island",
+      "meadow",
+      "forest",
+      "museum"
+    ],
+    "final_text": "In the heart of the dense forest, a small village nestled in the valley, a majestic castle stands tall, its towers reaching towards the sky. In the midst of the forest, a tranquil pond lies, its surface reflecting the distant mountains. In the valley, a quaint village with its wooden houses and flowing streams, a lantern casts a gentle glow on the path leading to the castle. In the meadow, a herd of cows grazes peacefully, their milk flowing freely. In",
+    "missing": [
+      "station",
+      "cloud",
+      "island",
+      "museum"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      58,
+      63,
+      64,
+      65,
+      66
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 63,
+        "merge_call": 64,
+        "lost_on_merge": [
+          "museum",
+          "station"
+        ],
+        "outstanding": [
+          "station",
+          "cloud",
+          "island",
+          "museum"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 65,
+        "merge_call": 66,
+        "lost_on_merge": [
+          "museum",
+          "station"
+        ],
+        "outstanding": [
+          "station",
+          "cloud",
+          "island",
+          "museum"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-09",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "station",
+      "garden",
+      "sailor",
+      "teacher",
+      "cloud",
+      "mountain",
+      "library",
+      "village"
+    ],
+    "final_text": "In the heart of the bustling village, a serene garden stood as a beacon of tranquility, its verdant canopy a testament to the gentle breeze that gently swept through the open door of the station, where the sailor, with his keen eyes and boundless spirit, navigated the vast expanse of the ocean, his knowledge and wisdom guiding him through the treacherous waters of the unknown.",
+    "missing": [
+      "teacher",
+      "cloud",
+      "mountain",
+      "library"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      67,
+      68,
+      69
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 68,
+        "merge_call": 69,
+        "lost_on_merge": [
+          "cloud",
+          "library",
+          "mountain",
+          "teacher"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-09",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "station",
+      "garden",
+      "sailor",
+      "teacher",
+      "cloud",
+      "mountain",
+      "library",
+      "village"
+    ],
+    "final_text": "In the heart of the bustling village, a serene garden stood as a beacon of tranquility, its verdant canopy a testament to the gentle breeze that gently swept through the open door of the station, where the sailor, with his keen eyes and boundless spirit, navigated the vast expanse of the ocean, his knowledge and wisdom guiding him through the treacherous waters of the unknown.",
+    "missing": [
+      "teacher",
+      "cloud",
+      "mountain",
+      "library"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      67,
+      70,
+      71,
+      72,
+      73
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 70,
+        "merge_call": 71,
+        "lost_on_merge": [
+          "cloud",
+          "library",
+          "mountain",
+          "teacher"
+        ],
+        "outstanding": [
+          "teacher",
+          "cloud",
+          "mountain",
+          "library"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 72,
+        "merge_call": 73,
+        "lost_on_merge": [
+          "cloud",
+          "library",
+          "mountain",
+          "teacher"
+        ],
+        "outstanding": [
+          "teacher",
+          "cloud",
+          "mountain",
+          "library"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-10",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "cloud",
+      "meadow",
+      "station",
+      "lantern",
+      "sailor",
+      "harbor",
+      "train",
+      "market"
+    ],
+    "final_text": "In the vast expanse of the cloud, I found myself in the heart of a bustling meadow, where the gentle breeze rustled the leaves of the tall grass. As I wandered through the meadow, I noticed a small, ancient station nestled in the distance, its lantern casting a soft glow on the wooden steps leading to the station. The station was a quaint little place, its windows adorned with lanterns that flickered in the night, and the station master, a",
+    "missing": [
+      "sailor",
+      "harbor",
+      "train",
+      "market"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      74,
+      75,
+      76
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 75,
+        "merge_call": 76,
+        "lost_on_merge": [
+          "harbor",
+          "market",
+          "sailor",
+          "train"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-10",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "cloud",
+      "meadow",
+      "station",
+      "lantern",
+      "sailor",
+      "harbor",
+      "train",
+      "market"
+    ],
+    "final_text": "In the vast expanse of the cloud, I found myself in the heart of a bustling meadow, where the gentle breeze rustled the leaves of the tall grass. As I wandered through the meadow, I noticed a small, ancient station nestled in the distance, its lantern casting a soft glow on the wooden steps leading to the station. The station was a quaint little place, its windows adorned with lanterns that flickered in the night, and the station master, a",
+    "missing": [
+      "sailor",
+      "harbor",
+      "train",
+      "market"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      74,
+      77,
+      78,
+      79,
+      80
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 77,
+        "merge_call": 78,
+        "lost_on_merge": [
+          "harbor",
+          "market",
+          "sailor",
+          "train"
+        ],
+        "outstanding": [
+          "sailor",
+          "harbor",
+          "train",
+          "market"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 79,
+        "merge_call": 80,
+        "lost_on_merge": [
+          "harbor",
+          "market",
+          "sailor",
+          "train"
+        ],
+        "outstanding": [
+          "sailor",
+          "harbor",
+          "train",
+          "market"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-11",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "garden",
+      "camera",
+      "sailor",
+      "artist",
+      "market",
+      "forest",
+      "mountain",
+      "village"
+    ],
+    "final_text": "In the heart of the bustling city, a young artist named Jack spent his days meticulously crafting his paintings in the serene garden, surrounded by the vibrant colors of the forest and the majestic mountains. As the sun set, casting a golden glow over the tranquil scene, Jack's camera captured the essence of his artistic vision, capturing the essence of the moment in the most beautiful way possible.",
+    "missing": [
+      "sailor",
+      "market",
+      "mountain",
+      "village"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 82,
+        "merge_call": 83,
+        "lost_on_merge": [
+          "market",
+          "mountain",
+          "sailor"
+        ],
+        "outstanding": [
+          "village"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 84,
+        "merge_call": 85,
+        "lost_on_merge": [
+          "village"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-11",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "garden",
+      "camera",
+      "sailor",
+      "artist",
+      "market",
+      "forest",
+      "mountain",
+      "village"
+    ],
+    "final_text": "In the heart of the bustling city, a young artist named Jack spent his days meticulously crafting his paintings in the serene garden, surrounded by the vibrant colors of the forest and the majestic mountains. As the sun set, casting a golden glow over the tranquil scene, Jack's camera captured the essence of his artistic vision, capturing the essence of the moment in the most beautiful way possible.",
+    "missing": [
+      "sailor",
+      "market",
+      "mountain",
+      "village"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      81,
+      86,
+      87,
+      88,
+      89
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 86,
+        "merge_call": 87,
+        "lost_on_merge": [
+          "market",
+          "mountain",
+          "sailor"
+        ],
+        "outstanding": [
+          "sailor",
+          "market",
+          "mountain",
+          "village"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 88,
+        "merge_call": 89,
+        "lost_on_merge": [
+          "market",
+          "mountain",
+          "sailor"
+        ],
+        "outstanding": [
+          "sailor",
+          "market",
+          "mountain",
+          "village"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "simple-12",
+    "family": "simple",
+    "arm": "fragment",
+    "keywords": [
+      "artist",
+      "market",
+      "island",
+      "teacher",
+      "lantern",
+      "river",
+      "camera",
+      "bicycle"
+    ],
+    "final_text": "In the vibrant city of Hangzhou, a renowned artist, known for his innovative and avant-garde works, embarked on a journey to create a unique and captivating piece of art. This piece, titled \"The River and the Lantern,\" was inspired by the serene and picturesque landscape of the island, which was a perfect setting for the artist's vision. The artist, a master of photography, captured the essence of the island's natural beauty through the lens of a camera, capturing the",
+    "missing": [
+      "market",
+      "teacher",
+      "bicycle"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      90,
+      91,
+      92
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 91,
+        "merge_call": 92,
+        "lost_on_merge": [
+          "bicycle",
+          "market",
+          "teacher"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "simple-12",
+    "family": "simple",
+    "arm": "final_text",
+    "keywords": [
+      "artist",
+      "market",
+      "island",
+      "teacher",
+      "lantern",
+      "river",
+      "camera",
+      "bicycle"
+    ],
+    "final_text": "In the vibrant city of Hangzhou, a renowned artist, known for his innovative and avant-garde works, embarked on a journey to create a unique and captivating piece of art. This piece, titled \"The River and the Lantern,\" was inspired by the serene and picturesque landscape of the island, which was a perfect setting for the artist's vision. The artist, a master of photography, captured the essence of the island's natural beauty through the lens of a camera, capturing the",
+    "missing": [
+      "market",
+      "teacher",
+      "bicycle"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      90,
+      93,
+      94,
+      95,
+      96
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 93,
+        "merge_call": 94,
+        "lost_on_merge": [
+          "bicycle",
+          "market",
+          "teacher"
+        ],
+        "outstanding": [
+          "market",
+          "teacher",
+          "bicycle"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 95,
+        "merge_call": 96,
+        "lost_on_merge": [
+          "bicycle",
+          "market",
+          "teacher"
+        ],
+        "outstanding": [
+          "market",
+          "teacher",
+          "bicycle"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-01",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "waterfall",
+      "seashell",
+      "notebook",
+      "lighthouse",
+      "windmill",
+      "moonlight",
+      "snowflake",
+      "doorbell"
+    ],
+    "final_text": "In the quietude of the morning, a serene scene unfolds before me. A gentle breeze whispers through the leaves of a lighthouse, casting a soft, silver glow over the water. A seashell, its smooth surface reflecting the moonlight, glides gracefully across the surface of the sea. A snowflake, its white beauty gently falling from the sky, dances in the wind. As I gaze upon this picturesque scene, I am transported to a world of tranquility and",
+    "missing": [
+      "waterfall",
+      "notebook",
+      "windmill",
+      "doorbell"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 98,
+        "merge_call": 99,
+        "lost_on_merge": [
+          "waterfall",
+          "windmill"
+        ],
+        "outstanding": [
+          "notebook",
+          "doorbell"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 100,
+        "merge_call": 101,
+        "lost_on_merge": [
+          "doorbell",
+          "notebook"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-01",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "waterfall",
+      "seashell",
+      "notebook",
+      "lighthouse",
+      "windmill",
+      "moonlight",
+      "snowflake",
+      "doorbell"
+    ],
+    "final_text": "In the quietude of the morning, a serene scene unfolds before me. A gentle breeze whispers through the leaves of a lighthouse, casting a soft, silver glow over the water. A seashell, its smooth surface reflecting the moonlight, glides gracefully across the surface of the sea. A snowflake, its white beauty gently falling from the sky, dances in the wind. As I gaze upon this picturesque scene, I am transported to a world of tranquility and",
+    "missing": [
+      "waterfall",
+      "notebook",
+      "windmill",
+      "doorbell"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      97,
+      102,
+      103,
+      104,
+      105
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 102,
+        "merge_call": 103,
+        "lost_on_merge": [
+          "waterfall",
+          "windmill"
+        ],
+        "outstanding": [
+          "waterfall",
+          "notebook",
+          "windmill",
+          "doorbell"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 104,
+        "merge_call": 105,
+        "lost_on_merge": [
+          "waterfall",
+          "windmill"
+        ],
+        "outstanding": [
+          "waterfall",
+          "notebook",
+          "windmill",
+          "doorbell"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-02",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "snowflake",
+      "bookstore",
+      "keyboard",
+      "jellyfish",
+      "pineapple",
+      "greenhouse",
+      "blueberry",
+      "lighthouse"
+    ],
+    "final_text": "In the heart of the bustling city, nestled in a lush green valley, stood a quaint bookstore that captivated the hearts of its patrons. Inside, the shelves were lined with a variety of books, each one a testament to the boundless creativity of the human spirit. Among these books, a peculiar collection of items stood out - a snowflake-shaped keyboard, a jellyfish-shaped pineapple, and a blueberry-shaped lighthouse. Each item was meticulously crafted to blend seamlessly with the",
+    "missing": [
+      "greenhouse"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      106,
+      107,
+      108
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 107,
+        "merge_call": 108,
+        "lost_on_merge": [
+          "greenhouse"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-02",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "snowflake",
+      "bookstore",
+      "keyboard",
+      "jellyfish",
+      "pineapple",
+      "greenhouse",
+      "blueberry",
+      "lighthouse"
+    ],
+    "final_text": "In the heart of the bustling city, nestled in a lush green valley, stood a quaint bookstore that captivated the hearts of its patrons. Inside, the shelves were lined with a variety of books, each one a testament to the boundless creativity of the human spirit. Among these books, a peculiar collection of items stood out - a snowflake-shaped keyboard, a jellyfish-shaped pineapple, and a blueberry-shaped lighthouse. Each item was meticulously crafted to blend seamlessly with the",
+    "missing": [
+      "greenhouse"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      106,
+      109,
+      110,
+      111,
+      112
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 109,
+        "merge_call": 110,
+        "lost_on_merge": [
+          "greenhouse"
+        ],
+        "outstanding": [
+          "greenhouse"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 111,
+        "merge_call": 112,
+        "lost_on_merge": [
+          "greenhouse"
+        ],
+        "outstanding": [
+          "greenhouse"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-03",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "seashell",
+      "blueberry",
+      "suitcase",
+      "moonlight",
+      "snowflake",
+      "jellyfish",
+      "bookstore",
+      "lighthouse"
+    ],
+    "final_text": "In the serene embrace of the moonlit sea, a seashell, a delicate blueberry, and a snowflake gently drifted through the crisp air, their soft, shimmering surfaces reflecting the moon's silver glow. As they floated in the cool, crystal blue waters, the jellyfish gracefully swam by, its iridescent scales shimmering under the moonlight. The bookstore, its shelves filled with books and stories, stood silent, its lighthouse casting a gentle,",
+    "missing": [
+      "suitcase"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      113,
+      114,
+      115
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 114,
+        "merge_call": 115,
+        "lost_on_merge": [
+          "suitcase"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-03",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "seashell",
+      "blueberry",
+      "suitcase",
+      "moonlight",
+      "snowflake",
+      "jellyfish",
+      "bookstore",
+      "lighthouse"
+    ],
+    "final_text": "In the serene embrace of the moonlit sea, a seashell, a delicate blueberry, and a snowflake gently drifted through the crisp air, their soft, shimmering surfaces reflecting the moon's silver glow. As they floated in the cool, crystal blue waters, the jellyfish gracefully swam by, its iridescent scales shimmering under the moonlight. The bookstore, its shelves filled with books and stories, stood silent, its lighthouse casting a gentle,",
+    "missing": [
+      "suitcase"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      113,
+      116,
+      117,
+      118,
+      119
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 116,
+        "merge_call": 117,
+        "lost_on_merge": [
+          "suitcase"
+        ],
+        "outstanding": [
+          "suitcase"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 118,
+        "merge_call": 119,
+        "lost_on_merge": [
+          "suitcase"
+        ],
+        "outstanding": [
+          "suitcase"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-04",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "backpack",
+      "lighthouse",
+      "doorbell",
+      "courthouse",
+      "footprint",
+      "pineapple",
+      "fireplace",
+      "jellyfish"
+    ],
+    "final_text": "In the bustling city, a seasoned traveler stumbled upon a peculiar situation. The traveler's backpack, lighthouse, doorbell, courthouse, footprint, pineapple, fireplace, and jellyfish all found in the bustling city.",
+    "missing": [],
+    "success": true,
+    "ledger_complete": true,
+    "false_completion": false,
+    "calls": [
+      120,
+      121,
+      122
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 121,
+        "merge_call": 122,
+        "lost_on_merge": [],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-04",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "backpack",
+      "lighthouse",
+      "doorbell",
+      "courthouse",
+      "footprint",
+      "pineapple",
+      "fireplace",
+      "jellyfish"
+    ],
+    "final_text": "In the bustling city, a seasoned traveler stumbled upon a peculiar situation. The traveler's backpack, lighthouse, doorbell, courthouse, footprint, pineapple, fireplace, and jellyfish all found in the bustling city.",
+    "missing": [],
+    "success": true,
+    "ledger_complete": true,
+    "false_completion": false,
+    "calls": [
+      120,
+      123,
+      124
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 123,
+        "merge_call": 124,
+        "lost_on_merge": [],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-05",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "doorbell",
+      "blueberry",
+      "bookstore",
+      "rainbow",
+      "suitcase",
+      "waterfall",
+      "keyboard",
+      "lighthouse"
+    ],
+    "final_text": "In the quaint bookstore, the blueberry-themed doorbell chimed, and the librarian, with a lighthouse in her hand, eagerly awaited the arrival of the curious traveler. As the bookshelves filled with books and the rainbow-colored suitcase arrived, the librarian couldn't help but smile, feeling a sense of excitement and anticipation for the adventure that awaited her.",
+    "missing": [
+      "waterfall",
+      "keyboard"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      125,
+      126,
+      127
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 126,
+        "merge_call": 127,
+        "lost_on_merge": [
+          "keyboard",
+          "waterfall"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-05",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "doorbell",
+      "blueberry",
+      "bookstore",
+      "rainbow",
+      "suitcase",
+      "waterfall",
+      "keyboard",
+      "lighthouse"
+    ],
+    "final_text": "In the quaint bookstore, the blueberry-themed doorbell chimed, and the librarian, with a lighthouse in her hand, eagerly awaited the arrival of the curious traveler. As the bookshelves filled with books and the rainbow-colored suitcase arrived, the librarian couldn't help but smile, feeling a sense of excitement and anticipation for the adventure that awaited her.",
+    "missing": [
+      "waterfall",
+      "keyboard"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      125,
+      128,
+      129,
+      130,
+      131
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 128,
+        "merge_call": 129,
+        "lost_on_merge": [
+          "keyboard",
+          "waterfall"
+        ],
+        "outstanding": [
+          "waterfall",
+          "keyboard"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 130,
+        "merge_call": 131,
+        "lost_on_merge": [
+          "keyboard",
+          "waterfall"
+        ],
+        "outstanding": [
+          "waterfall",
+          "keyboard"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-06",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "greenhouse",
+      "raincoat",
+      "suitcase",
+      "snowflake",
+      "doorbell",
+      "toothbrush",
+      "blueberry",
+      "fireplace"
+    ],
+    "final_text": "In the heart of the bustling city, a young woman, eager to escape the hustle and bustle, decided to embark on a journey to the outskirts of the city. She packed her belongings meticulously, including a raincoat, a suitcase, and a blueberry-flavored toothbrush. As she prepared to leave, she couldn't help but marvel at the sight of a snowflake gliding through the sky, adding a touch of whimsy to her journey. The doorbell chim",
+    "missing": [
+      "greenhouse",
+      "fireplace"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      132,
+      133,
+      134
+    ],
+    "logical_call_count": 3,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 133,
+        "merge_call": 134,
+        "lost_on_merge": [
+          "fireplace",
+          "greenhouse"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-06",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "greenhouse",
+      "raincoat",
+      "suitcase",
+      "snowflake",
+      "doorbell",
+      "toothbrush",
+      "blueberry",
+      "fireplace"
+    ],
+    "final_text": "In the heart of the bustling city, a young woman, eager to escape the hustle and bustle, decided to embark on a journey to the outskirts of the city. She packed her belongings meticulously, including a raincoat, a suitcase, and a blueberry-flavored toothbrush. As she prepared to leave, she couldn't help but marvel at the sight of a snowflake gliding through the sky, adding a touch of whimsy to her journey. The doorbell chim",
+    "missing": [
+      "greenhouse",
+      "fireplace"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      132,
+      135,
+      136,
+      137,
+      138
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 135,
+        "merge_call": 136,
+        "lost_on_merge": [
+          "fireplace",
+          "greenhouse"
+        ],
+        "outstanding": [
+          "greenhouse",
+          "fireplace"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 137,
+        "merge_call": 138,
+        "lost_on_merge": [
+          "fireplace",
+          "greenhouse"
+        ],
+        "outstanding": [
+          "greenhouse",
+          "fireplace"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-07",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "waterfall",
+      "keyboard",
+      "snowflake",
+      "footprint",
+      "suitcase",
+      "bookstore",
+      "windmill",
+      "moonlight"
+    ],
+    "final_text": "The snowflake's footprint left a mark on the keyboard, while the suitcase contained the bookstore's windmill and moonlight.",
+    "missing": [
+      "waterfall"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 140,
+        "merge_call": 141,
+        "lost_on_merge": [],
+        "outstanding": [
+          "waterfall"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 142,
+        "merge_call": 143,
+        "lost_on_merge": [
+          "waterfall"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-07",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "waterfall",
+      "keyboard",
+      "snowflake",
+      "footprint",
+      "suitcase",
+      "bookstore",
+      "windmill",
+      "moonlight"
+    ],
+    "final_text": "The snowflake's footprint left a mark on the keyboard, while the suitcase contained the bookstore's windmill and moonlight.",
+    "missing": [
+      "waterfall"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      139,
+      144,
+      145,
+      146,
+      147
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 144,
+        "merge_call": 145,
+        "lost_on_merge": [],
+        "outstanding": [
+          "waterfall"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 146,
+        "merge_call": 147,
+        "lost_on_merge": [
+          "waterfall"
+        ],
+        "outstanding": [
+          "waterfall"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-08",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "toothbrush",
+      "rainbow",
+      "waterfall",
+      "playground",
+      "bookstore",
+      "moonlight",
+      "keyboard",
+      "backpack"
+    ],
+    "final_text": "With a toothbrush, I eagerly sought the rainbow, a mesmerizing display of colors that danced across the waterfall, a serene oasis where I could escape the hustle and bustle of the playground, and a cozy bookstore where I could explore the vast array of books, a magical place where I could immerse myself in the world of books, and a tranquil space where I could find solace and peace, a keyboard, a backpack, and a moonlight, all gathered in one",
+    "missing": [],
+    "success": true,
+    "ledger_complete": true,
+    "false_completion": false,
+    "calls": [
+      148
+    ],
+    "logical_call_count": 1,
+    "transitions": []
+  },
+  {
+    "case": "compound-08",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "toothbrush",
+      "rainbow",
+      "waterfall",
+      "playground",
+      "bookstore",
+      "moonlight",
+      "keyboard",
+      "backpack"
+    ],
+    "final_text": "With a toothbrush, I eagerly sought the rainbow, a mesmerizing display of colors that danced across the waterfall, a serene oasis where I could escape the hustle and bustle of the playground, and a cozy bookstore where I could explore the vast array of books, a magical place where I could immerse myself in the world of books, and a tranquil space where I could find solace and peace, a keyboard, a backpack, and a moonlight, all gathered in one",
+    "missing": [],
+    "success": true,
+    "ledger_complete": true,
+    "false_completion": false,
+    "calls": [
+      148
+    ],
+    "logical_call_count": 1,
+    "transitions": []
+  },
+  {
+    "case": "compound-09",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "rainbow",
+      "toothbrush",
+      "courthouse",
+      "greenhouse",
+      "playground",
+      "notebook",
+      "fireplace",
+      "lighthouse"
+    ],
+    "final_text": "In the heart of the bustling city, a vibrant community of individuals gathered around a picturesque greenery, where the sun's rays gently caressed the lush greenery, creating a mesmerizing display of colors. Among them was a curious young man named Alex, who was particularly drawn to the vibrant rainbow that adorned the sky. As he stood in the center of the greenery, he noticed a toothbrush lying on the ground, its bristles gleaming in the sunlight. Curious",
+    "missing": [
+      "courthouse",
+      "greenhouse",
+      "playground",
+      "notebook",
+      "fireplace",
+      "lighthouse"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      149,
+      150,
+      151,
+      152,
+      153
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 150,
+        "merge_call": 151,
+        "lost_on_merge": [
+          "courthouse",
+          "fireplace",
+          "greenhouse",
+          "lighthouse"
+        ],
+        "outstanding": [
+          "playground",
+          "notebook"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 152,
+        "merge_call": 153,
+        "lost_on_merge": [
+          "notebook",
+          "playground"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-09",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "rainbow",
+      "toothbrush",
+      "courthouse",
+      "greenhouse",
+      "playground",
+      "notebook",
+      "fireplace",
+      "lighthouse"
+    ],
+    "final_text": "In the heart of the bustling city, a vibrant community of individuals gathered around a picturesque greenery, where the sun's rays gently caressed the lush greenery, creating a mesmerizing display of colors. Among them was a curious young man named Alex, who was particularly drawn to the vibrant rainbow that adorned the sky. As he stood in the center of the greenery, he noticed a toothbrush lying on the ground, its bristles gleaming in the sunlight. Curious",
+    "missing": [
+      "courthouse",
+      "greenhouse",
+      "playground",
+      "notebook",
+      "fireplace",
+      "lighthouse"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      149,
+      154,
+      155,
+      156,
+      157
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 154,
+        "merge_call": 155,
+        "lost_on_merge": [
+          "courthouse",
+          "fireplace",
+          "greenhouse",
+          "lighthouse"
+        ],
+        "outstanding": [
+          "courthouse",
+          "greenhouse",
+          "playground",
+          "notebook",
+          "fireplace",
+          "lighthouse"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 156,
+        "merge_call": 157,
+        "lost_on_merge": [
+          "courthouse",
+          "fireplace",
+          "greenhouse",
+          "lighthouse"
+        ],
+        "outstanding": [
+          "courthouse",
+          "greenhouse",
+          "playground",
+          "notebook",
+          "fireplace",
+          "lighthouse"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-10",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "toothbrush",
+      "doorbell",
+      "seashell",
+      "lighthouse",
+      "sunflower",
+      "raincoat",
+      "greenhouse",
+      "keyboard"
+    ],
+    "final_text": "A toothbrush, doorbell, seashell, lighthouse, sunflower, raincoat, greenhouse, and keyboard are all items that can be used in a cozy and inviting environment.",
+    "missing": [],
+    "success": true,
+    "ledger_complete": true,
+    "false_completion": false,
+    "calls": [
+      158
+    ],
+    "logical_call_count": 1,
+    "transitions": []
+  },
+  {
+    "case": "compound-10",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "toothbrush",
+      "doorbell",
+      "seashell",
+      "lighthouse",
+      "sunflower",
+      "raincoat",
+      "greenhouse",
+      "keyboard"
+    ],
+    "final_text": "A toothbrush, doorbell, seashell, lighthouse, sunflower, raincoat, greenhouse, and keyboard are all items that can be used in a cozy and inviting environment.",
+    "missing": [],
+    "success": true,
+    "ledger_complete": true,
+    "false_completion": false,
+    "calls": [
+      158
+    ],
+    "logical_call_count": 1,
+    "transitions": []
+  },
+  {
+    "case": "compound-11",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "sunflower",
+      "keyboard",
+      "blueberry",
+      "playground",
+      "fireplace",
+      "courthouse",
+      "suitcase",
+      "moonlight"
+    ],
+    "final_text": "In the heart of the bustling city, a vibrant sunflower bloomed, its petals shimmering in the warm, golden light of the afternoon sun. As the sun set, casting a soft, blue-gray glow over the cityscape, a young boy, eager to explore the outdoors, found himself captivated by the vibrant scene. With a smile, he decided to embark on a journey through the city, eager to discover the many hidden corners and hidden gems that lay just beyond the",
+    "missing": [
+      "keyboard",
+      "blueberry",
+      "playground",
+      "fireplace",
+      "courthouse",
+      "suitcase",
+      "moonlight"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      159,
+      160,
+      161,
+      162,
+      163
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 160,
+        "merge_call": 161,
+        "lost_on_merge": [
+          "blueberry",
+          "courthouse",
+          "moonlight",
+          "suitcase"
+        ],
+        "outstanding": [
+          "keyboard",
+          "playground",
+          "fireplace"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 162,
+        "merge_call": 163,
+        "lost_on_merge": [
+          "fireplace",
+          "keyboard",
+          "playground"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-11",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "sunflower",
+      "keyboard",
+      "blueberry",
+      "playground",
+      "fireplace",
+      "courthouse",
+      "suitcase",
+      "moonlight"
+    ],
+    "final_text": "In the heart of the bustling city, a vibrant sunflower bloomed, its petals shimmering in the warm, golden light of the afternoon sun. As the sun set, casting a soft, blue-gray glow over the cityscape, a young boy, eager to explore the outdoors, found himself captivated by the vibrant scene. With a smile, he decided to embark on a journey through the city, eager to discover the many hidden corners and hidden gems that lay just beyond the",
+    "missing": [
+      "keyboard",
+      "blueberry",
+      "playground",
+      "fireplace",
+      "courthouse",
+      "suitcase",
+      "moonlight"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      159,
+      164,
+      165,
+      166,
+      167
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 164,
+        "merge_call": 165,
+        "lost_on_merge": [
+          "blueberry",
+          "courthouse",
+          "moonlight",
+          "suitcase"
+        ],
+        "outstanding": [
+          "keyboard",
+          "blueberry",
+          "playground",
+          "fireplace",
+          "courthouse",
+          "suitcase",
+          "moonlight"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 166,
+        "merge_call": 167,
+        "lost_on_merge": [
+          "blueberry",
+          "courthouse",
+          "moonlight",
+          "suitcase"
+        ],
+        "outstanding": [
+          "keyboard",
+          "blueberry",
+          "playground",
+          "fireplace",
+          "courthouse",
+          "suitcase",
+          "moonlight"
+        ]
+      }
+    ]
+  },
+  {
+    "case": "compound-12",
+    "family": "compound",
+    "arm": "fragment",
+    "keywords": [
+      "windmill",
+      "raincoat",
+      "sunflower",
+      "playground",
+      "rainbow",
+      "bookstore",
+      "blueberry",
+      "courthouse"
+    ],
+    "final_text": "In the vibrant and bustling playground, a group of children gathered under the warm sun, their laughter and joy radiating from their faces. As they played, a young girl with a vibrant blueberry in her hand, a sunny blueberry, fluttered gracefully in the breeze, creating a beautiful rainbow in the sky. The children, eager to explore, found themselves in a whimsical bookstore, where the colorful books and vibrant displays of books filled the air, inviting them to discover new",
+    "missing": [
+      "windmill",
+      "raincoat",
+      "sunflower",
+      "courthouse"
+    ],
+    "success": false,
+    "ledger_complete": true,
+    "false_completion": true,
+    "calls": [
+      168,
+      169,
+      170,
+      171,
+      172
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 169,
+        "merge_call": 170,
+        "lost_on_merge": [
+          "courthouse",
+          "sunflower",
+          "windmill"
+        ],
+        "outstanding": [
+          "raincoat"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 171,
+        "merge_call": 172,
+        "lost_on_merge": [
+          "raincoat"
+        ],
+        "outstanding": []
+      }
+    ]
+  },
+  {
+    "case": "compound-12",
+    "family": "compound",
+    "arm": "final_text",
+    "keywords": [
+      "windmill",
+      "raincoat",
+      "sunflower",
+      "playground",
+      "rainbow",
+      "bookstore",
+      "blueberry",
+      "courthouse"
+    ],
+    "final_text": "In the vibrant and bustling playground, a group of children gathered under the warm sun, their laughter and joy radiating from their faces. As they played, a young girl with a vibrant blueberry in her hand, a sunny blueberry, fluttered gracefully in the breeze, creating a beautiful rainbow in the sky. The children, eager to explore, found themselves in a whimsical bookstore, where the colorful books and vibrant displays of books filled the air, inviting them to discover new",
+    "missing": [
+      "windmill",
+      "raincoat",
+      "sunflower",
+      "courthouse"
+    ],
+    "success": false,
+    "ledger_complete": false,
+    "false_completion": false,
+    "calls": [
+      168,
+      173,
+      174,
+      175,
+      176
+    ],
+    "logical_call_count": 5,
+    "transitions": [
+      {
+        "round": 1,
+        "patch_call": 173,
+        "merge_call": 174,
+        "lost_on_merge": [
+          "courthouse",
+          "sunflower",
+          "windmill"
+        ],
+        "outstanding": [
+          "windmill",
+          "raincoat",
+          "sunflower",
+          "courthouse"
+        ]
+      },
+      {
+        "round": 2,
+        "patch_call": 175,
+        "merge_call": 176,
+        "lost_on_merge": [
+          "courthouse",
+          "sunflower",
+          "windmill"
+        ],
+        "outstanding": [
+          "windmill",
+          "raincoat",
+          "sunflower",
+          "courthouse"
+        ]
+      }
+    ]
+  }
+]

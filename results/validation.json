@@ -1,0 +1,10 @@
+{
+  "state": "pass",
+  "paired_cases": 24,
+  "arms": 48,
+  "calls_checked": 176,
+  "independent_token_set_oracle": true,
+  "ledger_transitions_reconstructed": true,
+  "public_projection_equal": true,
+  "boundary_controls": 4
+}

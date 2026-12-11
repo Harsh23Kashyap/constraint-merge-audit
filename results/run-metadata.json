@@ -1,0 +1,13 @@
+{
+  "protocol_commit": "07a29e1da2605bd718be868daef7acd6558cffc6",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "torch": "2.15.0",
+  "transformers": "5.24.1",
+  "device": "mps",
+  "dtype": "float32",
+  "python": "3.14.7",
+  "cases_sha256": "85cf2d7cfde0a70872c3c429ccefbbb07004b055ef0aa3d5dd59585d1de2f108",
+  "protocol_sha256": "ac53d6eed2a5697b002c5cd255d58c618e753d5b0b52467b48486818ab49c393",
+  "started_utc": "2026-12-11T19:47:53Z"
+}

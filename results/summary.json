@@ -1,0 +1,39 @@
+{
+  "cases": 24,
+  "physical_calls": 176,
+  "difference_pp": 0,
+  "ci_pp": [
+    0,
+    0
+  ],
+  "fixes": 0,
+  "losses": 0,
+  "ties": 24,
+  "families": {
+    "simple": {
+      "fragment": 0,
+      "final_text": 0
+    },
+    "compound": {
+      "fragment": 3,
+      "final_text": 3
+    }
+  },
+  "fragment": {
+    "success": 3,
+    "false_completion": 19,
+    "logical_calls": 90,
+    "generated_tokens": 5642,
+    "merge_loss_events": 30,
+    "keyword_coverage": 0.609375
+  },
+  "final_text": {
+    "success": 3,
+    "false_completion": 0,
+    "logical_calls": 110,
+    "generated_tokens": 6819,
+    "merge_loss_events": 41,
+    "keyword_coverage": 0.6145833333333334
+  },
+  "headline": "Both policies completed 3 of 24 paragraphs. Rechecking changed the completion verdicts, not final success."
+}
