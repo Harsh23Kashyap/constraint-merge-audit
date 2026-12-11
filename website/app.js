@@ -28,6 +28,7 @@ function saveNotes() {
   catch { $('#note-status').textContent = 'Browser storage is unavailable. Export this case to keep your notes.'; }
 }
 function renderStage() {
+  const restoreStageFocus = $('#stages').contains(document.activeElement);
   const row = outcome(), refs = row.calls, call = data.calls.find(value => value.call === refs[stage]);
   const absent = missing(row.keywords, call.response);
   $('#stages').replaceChildren(...refs.map((id,index) => {
@@ -35,6 +36,7 @@ function renderStage() {
     button.type = 'button'; button.setAttribute('aria-pressed', String(stage === index));
     button.onclick = () => { stop(); stage = index; renderStage(); }; return button;
   }));
+  if (restoreStageFocus) $('#stages').children[stage].focus();
   $('#required-words').replaceChildren(...row.keywords.map(word => node('span', word, 'word' + (absent.includes(word) ? ' missing' : ''))));
   $('#stage-meta').textContent = `Saved ${call.stage.replaceAll('_',' ')} response · ${call.output_tokens} generated tokens${call.hit_token_cap ? ' · token limit reached' : ''}`;
   const response = $('#response'); response.replaceChildren();
@@ -86,7 +88,7 @@ function renderSummary() {
 async function load() {
   $('#load-state').hidden = false; $('#load-state').textContent = 'Loading the saved run…'; $('#retry').hidden = true;
   try {
-    const response = await fetch('data.json'); if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const response = await fetch('data.json', {cache:'no-store'}); if (!response.ok) throw new Error(`HTTP ${response.status}`);
     data = await response.json();
     if (data.cases.length !== 24 || data.outcomes.length !== 48 || !data.summary) throw new Error('Incomplete saved study');
     const requested = new URL(location.href).searchParams.get('case'); selected = data.cases.some(row => row.id === requested) ? requested : data.cases[0].id;
